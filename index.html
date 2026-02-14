@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List Web App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="app-title">To-Do List Web App</h2>
+
+<div class="container">
+
+    <!-- LEFT CARD -->
+    <div class="card">
+        <form id="todoForm">
+            <input type="text" id="title" placeholder="Title" required>
+            <textarea id="description" placeholder="Description" required></textarea>
+            <button type="submit" class="save-btn">Save</button>
+        </form>
+    </div>
+
+    <!-- RIGHT LIST -->
+    <div class="list-container">
+        <div class="list-header">
+            <span>Title</span>
+            <span>Description</span>
+            <span>Delete</span>
+        </div>
+
+        <div id="taskList"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
